@@ -21,11 +21,11 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6k0084_000.yaml, hash: 'sha256:627c047705de198b5f52ca1bc5b4268aaacf7baa8c0e20f7e752254027fbe662'}
+  - {seq: 0, filename: KR6k0084_000.yaml, hash: 'sha256:780737140558c783a24c2ddf7e6dea7a146a8411abb683744db2897edb5a724f'}
   - {seq: 1, filename: KR6k0084_001.yaml, hash: 'sha256:45873dcaabe0ab2e3004e27f2f87878187eaab8a3eff03ae553003034985ae22'}
   - {seq: 2, filename: KR6k0084_002.yaml, hash: 'sha256:9d31fb9a2f61a7e8c476a62afbe9a7b13f20262e595161e8416794c68359b9bf'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6k0084_000.markers.yaml, hash: 'sha256:51e8fff85b3c150b6dbb4d55400d29a0a4a8694fa9097712d1a76602a5996f49'}
+  - {seq: 0, role: markers, filename: assets/KR6k0084_000.markers.yaml, hash: 'sha256:d73371a337ad01f3723b6a58027d8c337e4ec45a0c936bb7acc2cdbd4f0038e8'}
   - {seq: 1, role: markers, filename: assets/KR6k0084_001.markers.yaml, hash: 'sha256:35f1913b0b80ce571ae25cf24f8ce19a81b54db072b5f7e7bfd34fdeaccf602d'}
   - {seq: 2, role: markers, filename: assets/KR6k0084_002.markers.yaml, hash: 'sha256:61df45104a5f9761eb66d260e752e3261fdf2b5a0f2fd1aee041e1c2f3d7219d'}
 table_of_contents:
@@ -33,7 +33,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6k0084_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -43,7 +43,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6k0084_X_000-mulu-2
     span:
-    - front
+    - body
     - 106
     - 106
   label: 菩薩戒經義疏會本
@@ -79,7 +79,7 @@ table_of_contents:
   label: 䟦
   type: mulu
   level: 1
-hash: sha256:bb7970149e68ccaa06ece06638048c69430ed6598e31a04cc85b8f2592080146
+hash: sha256:21fa9136378a93ac36016705a6ed582b1b7fedabe5e4571fa80f1f8a0346d2c5
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

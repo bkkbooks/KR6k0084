@@ -1,14 +1,11 @@
 canonical_identifier: bkk:krp/KR6k0084/x/v1/juan/0
 seq: 0
-front:
+body:
   text: 菩薩戒經義疏會本序余友隱公會此經疏余一覽已乃讚歎曰字不訛句不碎有益于物蓋莫大焉然此義疏荊溪不解之於前四明不釋之於後故無鈔記足可全依如是則但會經疏不亦宜乎隱公聞之請以題端因而筆記云爾貞享甲子臘月下旬台宗比丘唯忍子敘
   hash: sha256:dee07417d2e1dc82c808f052a4ec02fe575946eb0c6c98b1916f8e2c13631571
   markers:
   - {type: 序, offset: 0, content: 序, id: KR6k0084_X_000-mulu-1, level: '1'}
   - {type: 其他, offset: 106, content: 菩薩戒經義疏會本, id: KR6k0084_X_000-mulu-2, level: '1'}
-body:
-  text: ''
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 梵網菩薩戒經義疏
   edition:
@@ -17,4 +14,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X38/X38n0676.xml
     old_id: X38n0676
-hash: sha256:627c047705de198b5f52ca1bc5b4268aaacf7baa8c0e20f7e752254027fbe662
+hash: sha256:780737140558c783a24c2ddf7e6dea7a146a8411abb683744db2897edb5a724f
